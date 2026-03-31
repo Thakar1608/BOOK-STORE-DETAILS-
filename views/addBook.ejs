@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add A New Masterpiece</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="/" class="nav-brand">
+            <span class="material-icons-round">library_books</span>
+            BookSphere
+        </a>
+        <ul class="nav-links">
+            <li><a href="/">Explore</a></li>
+            <li><a href="/manage-books">Manage Library</a></li>
+        </ul>
+    </nav>
+    <div class="page-header">
+        <h1>Add New Masterpiece</h1>
+    </div>
+    <div class="form-container">
+        <form action="/add" method="POST">
+            <div class="form-group">
+                <label for="title">Book Title</label>
+                <input type="text" name="title" id="title" required>
+            </div>
+            <div class="form-group">
+                <label for="description">Captivating Description</label>
+                <textarea name="description" id="description" rows="5" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="image">Cover Image URL</label>
+                <input type="url" name="image" id="image" required>
+            </div>
+            <div class="form-group">
+                <label for="price">Price (₹)</label>
+                <input type="number" step="0.01" name="price" id="price" required>
+            </div>
+            <div class="form-group">
+                <label for="publish_date">Publish Date</label>
+                <input type="date" name="publish_date" id="publish_date" required>
+            </div>
+            <div class="form-group">
+                <label for="author">Author Name</label>
+                <input type="text" name="author" id="author" required>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 16px;">
+                <span class="material-icons-round">publish</span>
+                Publish to Store
+            </button>
+        </form>
+    </div>
+</body>
+</html>
